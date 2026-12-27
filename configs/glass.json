@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "backend": {
+    "preferred": "AGSL",
+    "fallback": "GLSL",
+    "lastResort": "solid",
+    "webView": false
+  },
+  "optics": {
+    "indexOfRefraction": 1.5,
+    "maxRefractionPhysicalPx": 16,
+    "virtualThickness": 4,
+    "fresnelF0": 0.04,
+    "fresnelPower": 5,
+    "maxPairwiseRgbSeparationPhysicalPx": 5,
+    "typicalRgbSeparationPhysicalPx": 0.8,
+    "centerRgbSeparationPhysicalPx": 0.1,
+    "overloadRgbSeparationPhysicalPx": 0.5,
+    "blurPhysicalPx": 6,
+    "saturation": 1.25,
+    "highlightStrength": 0.18,
+    "microNormalStrength": 0.02,
+    "noiseStrength": 0.01,
+    "stableNoise": true
+  },
+  "material": {
+    "idleLight": "#FFFFFF",
+    "idleDark": "#242428"
+  },
+  "render": {
+    "idleButtonLinearScale": 0,
+    "pressedButtonLinearScale": 1,
+    "overloadPressedLinearScale": 0.3,
+    "defaultPanelLinearScale": 0.5,
+    "qualityLevels": [
+      1,
+      0.75,
+      0.5,
+      0.3
+    ],
+    "textScale": 1,
+    "iconScale": 1,
+    "secureBackdropExcluded": true
+  }
+}

@@ -1,0 +1,5 @@
+# Owner-supplied visual reference
+
+The previously attached ielts-trainer.zip was inspected in the conversation: relevant files ielts-trainer/styles.css, app.js and index.html. CSS inspection found translucent surfaces, backdrop blur (cards 6 px; logo/wallpaper 8 px; scrollbar 4 px), saturation 115–145%, light glass rgba(248,249,252,.62), stronger glass .78, white border .58, inset highlights and button press scale .97; some nav styles override backdrop filter to none. JS includes pointer handling for the scrollbar. No actual displacement map or native optical shader was found in inspected files. Treat as visual reference, not ready-made refraction algorithm.
+
+Re-inspect exact archive locally before implementation, respecting CSS cascade and JS behavior. Use only user-authorized design portions; no app logic, authentication, DB, dependencies or educational content is needed. Do not use the unrelated Lc-site repository. Keep the archive private in references/local/ (ignored); do not publish original files, data or credentials. Implement original visual UI with native refraction, RGB dispersion and performance policy described in docs/PRISM_GLASS.md.

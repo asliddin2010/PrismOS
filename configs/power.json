@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "defaultMode": "balanced",
+  "respectThermalProtection": true,
+  "respectAccessibility": true,
+  "profiles": {
+    "performance": {
+      "panelMaxScale": 1
+    },
+    "balanced": {
+      "panelMaxScale": 1
+    },
+    "batterySaver": {
+      "panelMaxScale": 0.5
+    },
+    "ultraSaver": {
+      "solidOnly": true
+    }
+  }
+}

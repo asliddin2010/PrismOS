@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "model": "SM-A205FN/DS",
+  "soc": "Exynos 7884",
+  "gpu": "Mali-G71 MP2",
+  "nominalRamMiB": 3072,
+  "displayPhysicalPx": [
+    720,
+    1560
+  ],
+  "refreshHz": 60,
+  "preferAndroid": 14,
+  "fallbackAndroid": 13,
+  "hardwareVerified": false,
+  "automaticFlash": false,
+  "selinuxEnforcingRequired": true
+}

@@ -1,0 +1,2 @@
+# Configuration contract
+These JSON files are proposed defaults, not executable device settings. Each module must validate schemaVersion, units, types and ranges; reject invalid values and apply safe fallback. Physical pixel offsets are display-space units; scales are linear (0.3 = 9% pixel count). Hardware-dependent memory values are experiments only. Battery/thermal/accessibility/security fallback overrides visual settings. No automatic hardware changes.
