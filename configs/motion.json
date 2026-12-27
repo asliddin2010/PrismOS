@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "stiffness": 350,
+  "dampingRatio": 0.85,
+  "normalizedMass": 1,
+  "pressedScale": 0.97,
+  "pressMs": 100,
+  "releaseMs": 220,
+  "launchMsRange": [
+    280,
+    380
+  ],
+  "closeMsRange": [
+    250,
+    350
+  ],
+  "preserveVelocity": true,
+  "respectReducedMotion": true
+}

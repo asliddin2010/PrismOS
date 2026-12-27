@@ -1,0 +1,13 @@
+references/local/
+*.zip
+*.apk
+*.img
+*.key
+*.jks
+*.keystore
+.env
+out/
+.cache/
+node_modules/
+private/
+vendor-blobs/

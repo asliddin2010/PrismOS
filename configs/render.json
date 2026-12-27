@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "targetFps": 60,
+  "frameBudgetMs": 16.67,
+  "glassGpuBudgetMs": 3,
+  "extraGlassMemoryMiBTarget": 64,
+  "upgradeHeadroomFrameMs": 12,
+  "qualityDowngradeDelayMs": 150,
+  "qualityUpgradeDelayMs": 1000,
+  "sharedEligibleBackdrop": true,
+  "reuseTargets": true,
+  "renderOnDemand": true,
+  "solidFallback": true
+}
